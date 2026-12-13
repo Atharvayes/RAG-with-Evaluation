@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Model files
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Logs
+*.log
+
+# Cache
+.cache/
+huggingface_cache/
+
+# Vector databases
+chroma_db/
+chroma/
